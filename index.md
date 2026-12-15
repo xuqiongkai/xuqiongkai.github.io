@@ -14,9 +14,14 @@ If you're passionate about these research topics, I would love to hear your thou
 *Email: qiongkai.xu[at]mq.edu.au*
 
 ### We are Hiring!
-+ Two on-shore Research Assistants (RAs) on adversarial machine learning research. (More details about the [jobs](./files/RA_Adv_ML_2026_Sep.pdf).)
++ One **on-shore** Research Assistants (RAs) on adversarial machine learning research. (More details about the [jobs](./files/RA_Adv_ML_2026_Sep.pdf).)
 
 ### Latest News
+
++ [Dec, 2026] Our 2nd Anti-BAD competition [Anti-BAD-MM]() has been accepted at [IJCNN 2027](https://ijcnn.org/2027)!
+
++ [Dec, 2026] I am grateful to be selected regular member of *the ALTA executive committee* for the upcoming 2027-2028 term.
+
 + [Sep, 2026] Our GenChal on *"Generalisable Authorship Attribution in Human- and LLM-Generated Texts"* has been accepted to INLG 2026! You’re very welcome to take on the challenge and join the competition next year!
 + [Aug, 2026] **Three papers** on *"Semantic Recovery Attacks"*, *"LLM Authorship Attribution"* and *"Cost-Efficient Evaluation"* have been accepted to EMNLP 2026!
 + [May, 2026] We are grateful to have received support from several grants. A few short-term Research Assistant positions and Master of Research scholarships are now open for applications. Please email me if you are interested in research challenges related to backdoor attacks and defenses and/or ML watermarking. 

@@ -18,6 +18,8 @@ If you're passionate about these research topics, I would love to hear your thou
 
 ### Latest News
 
++ [Dec, 2026] Our team have been awarded an *ARC Discovery Project* grant!
+
 + [Dec, 2026] Our 2nd Anti-BAD competition [Anti-BAD-MM]() has been accepted at [IJCNN 2027](https://ijcnn.org/2027)!
 
 + [Dec, 2026] I am grateful to be selected regular member of *the ALTA executive committee* for the upcoming 2027-2028 term.

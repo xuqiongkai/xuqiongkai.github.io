@@ -17,6 +17,7 @@ If you're passionate about these research topics, I would love to hear your thou
 + One **on-shore** Research Assistants (RAs) on adversarial machine learning research. (More details about the [jobs](./files/RA_Adv_ML_2026_Sep.pdf).)
 
 ### Latest News
++ [Dec, 2026] Our paper *"OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models"* has been accepted to ICLR 2027! Congratulations to Tao and team!
 
 + [Dec, 2026] Our team have been awarded an *ARC Discovery Project* grant!
 

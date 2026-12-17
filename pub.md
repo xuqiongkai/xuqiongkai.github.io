@@ -10,7 +10,11 @@ A complete list of publications: [[Google Scholar](https://scholar.google.com.au
 
 *Corresponding author* (&#x2709;) and *Equal contribution* (&#xFE61;)
 
-<!-- ### To Appear -->
+### To Appear
++ [C44] [**OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models**](https://openreview.net/pdf?id=YD3P9EI37h)\
+Tao Shi, Caoyi Xiang, Qiongkai Xu, Jey Han Lau\
+*<span style="color:gray"> In Proceedings of the Fifteenth International Conference on Learning Representations (ICLR), Apr 2027</span>.*
+
 ### 2026
 
 + [C43] [**Few-shot Semantic Recovery Attacks on Image Embeddings**](https://aclanthology.org/2026.emnlp-main.2368.pdf)\

@@ -12,7 +12,7 @@ A complete list of publications: [[Google Scholar](https://scholar.google.com.au
 
 ### To Appear
 + [C44] [**OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models**](https://openreview.net/pdf?id=YD3P9EI37h)\
-Tao Shi, Caoyi Xiang, Qiongkai Xu, Jey Han Lau\
+Tao Shi, Chaoyi Xiang, Qiongkai Xu, Jey Han Lau\
 *<span style="color:gray"> In Proceedings of the Fifteenth International Conference on Learning Representations (ICLR), Apr 2027</span>.*
 
 ### 2026
